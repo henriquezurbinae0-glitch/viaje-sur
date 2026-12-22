@@ -141,3 +141,40 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .letter p{font-size:20px}
 .letter .sig{text-align:center;font-size:24px;margin-top:22px}
 .hero .hu{animation-play-state:paused}.hero.in .hu{animation-play-state:running}
+
+/* Nueva portada: mensaje principal */
+.hero .hero-in .hsub {
+  width: 100%;
+  max-width: 530px;
+  text-align: center;
+  margin: 12px auto 0;
+  color: var(--ink);
+}
+
+.hero-message {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(29px, 7.5vw, 43px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.2;
+  margin: 0 auto 18px;
+  max-width: 490px;
+  color: var(--ink);
+}
+
+.hero-invitation {
+  font-family: Jost, sans-serif;
+  font-size: clamp(17px, 4.5vw, 21px);
+  font-weight: 300;
+  line-height: 1.6;
+  margin: 0 auto;
+  color: var(--muted);
+  letter-spacing: .02em;
+}
+
+.hero .hint {
+  margin-top: 38px;
+}
+
+.hero .hu{animation-play-state:paused}
+.hero.in .hu{animation-play-state:running}

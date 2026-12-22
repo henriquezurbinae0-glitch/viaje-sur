@@ -1,0 +1,6 @@
+Guarda aquí tus fotos con estos nombres (jpg):
+corazon-1.jpg corazon-2.jpg corazon-3.jpg
+pirihueico-1.jpg pirihueico-2.jpg pirihueico-3.jpg
+huilohuilo-1.jpg huilohuilo-2.jpg huilohuilo-3.jpg
+conaripe-1.jpg conaripe-2.jpg conaripe-3.jpg
+Si falta una foto, se muestra el marco de color.

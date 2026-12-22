@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Un viaje para nosotros</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="gate">
+  <p class="serif" style="font-size:30px;font-style:italic">Hay algo para ti…</p>
+  <div class="env"><button class="seal" id="seal" aria-label="Abrir el sobre">♥</button></div>
+  <p>Toca el sello para abrirlo</p>
+</div>
+
+<main id="main" hidden>
+    <section id="carta">
+    <h2 class="rv">Una carta para ti</h2>
+    <div class="letter rv" style="margin-top:26px" id="letter"></div>
+    <p class="rv" style="margin-top:34px"><button class="btn" id="seguir">Continuar ↓</button></p>
+  </section>
+
+  <section class="hero" id="hero">
+    <div class="sun" aria-hidden="true"></div>
+    <div class="hero-in">
+      <p class="eyebrow hu a">Para ti, mi amor</p>
+      <div class="orn hu b" aria-hidden="true"><span></span><i>♥</i><span></span></div>
+      <h1 id="hTitle" class="hu c">Feliz<br>aniversario</h1>
+      <p class="hsub hu d">Preparé algo para celebrarnos.<br>Ven, te lo cuento viajando.</p>
+      <div class="hint hu e" aria-hidden="true">⌄</div>
+    </div>
+    <svg class="land" viewBox="0 0 400 200" aria-hidden="true">
+      <path d="M0 125L55 85 105 118 165 62 225 112 290 78 345 112 400 92V200H0Z" fill="#E1DACA"/>
+      <path d="M205 200L272 58 345 200Z" fill="#C1B6A3"/>
+      <path d="M258 92L272 58 287 92Q272 101 258 92Z" fill="#F5F5EB"/>
+      <path d="M0 158C60 128 120 150 190 140 260 128 330 150 400 134V200H0Z" fill="#B3907A" opacity=".38"/>
+      <path d="M0 176C70 156 140 172 210 164 290 156 340 170 400 160V200H0Z" fill="#C1B6A3"/>
+      <g fill="#B3907A"><path d="M24 172l8-28 8 28zM40 176l7-22 7 22zM352 168l8-28 8 28zM338 174l7-22 7 22z"/></g>
+      <rect y="186" width="400" height="5" fill="#B3907A" opacity=".45"/>
+      <path d="M0 188.5H400" stroke="#F5F5EB" stroke-width="1" stroke-dasharray="6 6" opacity=".8"/>
+      <g class="mcar"><g transform="translate(0,174)"><rect x="0" y="4" width="26" height="7" rx="2.5" fill="#1f7a77"/><path d="M6 4L9 -1H18L22 4Z" fill="#1f7a77"/><path d="M10 3L11.5 0H17L19.5 3Z" fill="#E1DACA"/><circle cx="7" cy="11.5" r="2.6" fill="#4b4036"/><circle cx="20" cy="11.5" r="2.6" fill="#4b4036"/></g></g>
+    </svg>
+  </section>
+
+  <section id="ruta">
+    <h2 class="rv">Nuestra ruta al sur</h2>
+    <p class="lead rv">Sube al auto y recorre conmigo los lugares donde vamos a perdernos juntos.</p>
+    <div class="mapwrap rv">
+      <svg id="map" viewBox="0 0 360 560" role="img" aria-label="Mapa ilustrado del sur de Chile con la ruta del viaje">
+        <rect width="360" height="560" fill="var(--sea)"/>
+        <g id="waves" fill="none" stroke="var(--line)" stroke-width="1.2" opacity=".8"></g>
+        <path d="M100 0C80 70 125 120 105 190 90 250 140 290 150 350 160 400 165 430 150 470 140 510 150 540 140 560L360 560 360 0Z" fill="var(--land)" stroke="var(--line)" stroke-width="1.4"/>
+        
+        <ellipse cx="222" cy="215" rx="24" ry="17" fill="var(--sea)" stroke="var(--line)"/><ellipse cx="172" cy="255" rx="24" ry="15" fill="var(--sea)" stroke="var(--line)"/>
+        <ellipse cx="287" cy="352" rx="10" ry="34" transform="rotate(8 287 352)" fill="var(--sea)" stroke="var(--line)"/>
+        <g id="mts" fill="var(--line)" opacity=".9"></g>
+        <path id="road" fill="none" stroke="var(--line)" stroke-width="9" stroke-linecap="round"/>
+        <path fill="none" stroke="var(--land)" stroke-width="1.2" stroke-dasharray="5 6" id="road2"/>
+        <path id="prog" fill="none" stroke="var(--car)" stroke-width="3.4" stroke-linecap="round"/>
+        <g id="stops"></g>
+        <g id="car"><defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a9a94"/><stop offset=".5" stop-color="#1f7a77"/><stop offset="1" stop-color="#0f4d4c"/></linearGradient></defs><rect x="-10" y="-8.6" width="6" height="2.4" rx="1" fill="#2b2622"/><rect x="-10" y="6.2" width="6" height="2.4" rx="1" fill="#2b2622"/><rect x="6" y="-8.6" width="6" height="2.4" rx="1" fill="#2b2622"/><rect x="6" y="6.2" width="6" height="2.4" rx="1" fill="#2b2622"/><rect x="-13" y="-7" width="26" height="14" rx="5" fill="url(#cg)" stroke="#0a3837" stroke-width=".6"/><rect x="-3" y="-5.2" width="8" height="10.4" rx="2" fill="#E1DACA" opacity=".85"/><rect x="6" y="-5" width="3.5" height="10" rx="1.4" fill="#E1DACA" opacity=".6"/><rect x="-12" y="-5.5" width="6" height="3" rx="1.5" fill="#fff" opacity=".16"/></g>
+        <text x="20" y="548" class="serif" font-style="italic" font-size="14" fill="var(--muted)">Océano Pacífico</text>
+      </svg>
+    </div>
+    <input type="range" id="rng" min="0" max="1000" value="0" step="1" aria-label="Conducir el auto por la ruta">
+    <p id="note" class="lead" style="margin:4px auto 0;font-size:15px;font-style:italic">Desliza para conducir tú, o toca el botón</p>
+    <p style="margin-top:22px"><button class="btn" id="go"></button></p>
+  </section>
+
+      <section id="lugares">
+    <h2 class="rv">Los lugares que vamos a conocer</h2>
+    <p class="lead rv">Desliza hacia el lado para recorrerlos →</p>
+    <div id="strip" class="carr rv"></div>
+    <div id="dots" class="dots"></div>
+  </section>
+
+  <section id="refugio" class="refugio">
+    <h2 class="rv">Nuestro refugio</h2>
+    <p class="lead rv">Entre tanto camino, también tenemos dónde quedarnos.</p>
+    <div class="arch rv"><img src="fotos/coigue-lodge.jpg" alt="Cabaña de madera de Coigue Lodge en medio del bosque"></div>
+    <p class="name serif rv">Coigue Lodge</p>
+    <p class="lead rv" style="margin-bottom:0">Una cabaña de madera escondida en el bosque, hecha para despertar juntos, tomar algo calentito y no tener apuro por nada.</p>
+  </section>
+
+    <section id="vale">
+    <p class="serif rv" style="font-size:22px;font-style:italic;color:var(--gold);margin:0 0 18px">Y un regalito para el camino</p>
+    <div class="ticket rv" id="ticket">
+      <div class="tk-img"><img src="fotos/termasgeometricas.jpg" alt="Termas Geométricas" onerror="this.remove()"><div class="stamp">♥ Canjeado</div></div>
+      <div class="tk-body">
+        <p class="tk-kicker">VALE POR</p>
+        <h2>1 día en las termas</h2>
+        <p class="tk-txt">Un día entero para relajarnos juntos entre agua caliente, bosque y vapor. Sin horarios y sin apuro.</p>
+        <p class="tk-meta">Válido para dos personas · Se canjea durante el viaje</p>
+        <button class="btn" id="canje">Canjear vale</button>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="invita">
+    <div class="pass rv">
+      <p class="serif" style="font-size:20px;font-style:italic;color:var(--gold);margin:0">Pasaje de ida, y de vuelta también, pero contigo</p>
+      <dl>
+        <div><dt>Destino</dt><dd>El sur de Chile</dd></div>
+        <div><dt>Pasajeras</dt><dd>Tú y yo</dd></div>
+        <div><dt>Salida</dt><dd id="fecha">Muy pronto</dd></div>
+        <div><dt>Equipaje</dt><dd>Abrigo y ganas de abrazarnos</dd></div>
+        <div style="grid-column:1/-1"><dt>Nos quedamos en</dt><dd>Coigue Lodge</dd></div>
+      </dl>
+      <hr>
+      <div id="ask">
+        <p class="q serif">¿Te vienes conmigo?</p>
+        <div class="ans"><button class="btn yes" id="yes">Sí, mil veces</button><button class="btn" id="no">Déjame pensarlo</button></div>
+      </div>
+      <div id="done"><p>Sabía que dirías que sí.<br>Prepárate, mi amor: nos vamos al sur.</p></div>
+    </div>
+  </section>
+  <footer>Con todo mi amor ♥</footer>
+</main>
+
+<button id="mus" class="mus" aria-label="Música" aria-pressed="true" hidden>♫</button>
+<audio id="aud" src="musica.mp3" loop preload="auto"></audio>
+<script src="script.js"></script>
+</body>
+</html>
